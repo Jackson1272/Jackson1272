@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jackson Kretzer | Mechanical Engineering Portfolio</title>
+<meta name="description" content="Mechanical engineering portfolio of Jackson Kretzer, Virginia Tech.">
+<style>
+  :root { --ink:#16181d; --muted:#5b6270; --line:#e3e6eb; --bg:#fafbfc; --accent:#861f41; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  a { color:var(--accent); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { padding:56px 0 32px; border-bottom:1px solid var(--line); background:#fff; }
+  header h1 { margin:0; font-size:2.2rem; letter-spacing:-0.02em; }
+  header .tag { margin:6px 0 16px; color:var(--muted); font-size:1.05rem; }
+  header nav a { margin-right:18px; font-weight:600; text-decoration:none; }
+  .summary { margin:18px 0 0; max-width:720px; }
+  .skills { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; padding:0; list-style:none; }
+  .skills li { font-size:.85rem; padding:3px 10px; border:1px solid var(--line); border-radius:999px; background:var(--bg); }
+  .toc { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:10px; margin:28px 0 8px; }
+  .toc a { display:block; padding:10px 12px; background:#fff; border:1px solid var(--line); border-radius:8px; text-decoration:none; color:var(--ink); font-size:.9rem; }
+  .toc a b { display:block; color:var(--accent); }
+  section.project { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:28px; margin:28px 0; }
+  .project h2 { margin:0; font-size:1.45rem; }
+  .meta { color:var(--muted); font-size:.92rem; margin:4px 0 16px; }
+  .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:0 0 18px; }
+  .facts div { background:var(--bg); border-radius:8px; padding:10px 12px; font-size:.88rem; }
+  .facts b { display:block; font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  .project h3 { font-size:1rem; margin:18px 0 4px; }
+  .project p { margin:0 0 8px; }
+  .project ul { margin:4px 0 8px; padding-left:20px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-top:18px; }
+  figure { margin:0; }
+  figure img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:8px; border:1px solid var(--line); background:#eef0f3; display:block; }
+  figure.missing img { display:none; }
+  figure.missing::before { content:"PHOTO NEEDED: " attr(data-need); display:flex; align-items:center; justify-content:center; text-align:center; aspect-ratio:4/3; padding:16px; border:2px dashed #c9ced6; border-radius:8px; color:#8a919e; font-size:.85rem; }
+  figcaption { font-size:.82rem; color:var(--muted); margin-top:6px; }
+  .status { display:inline-block; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em; padding:2px 8px; border-radius:4px; background:#fff4d6; color:#7a5a00; margin-left:8px; vertical-align:middle; }
+  footer { padding:32px 0 56px; color:var(--muted); font-size:.9rem; }
+  @media print { body{background:#fff;} section.project{break-inside:avoid; border:none; padding:0 0 12px;} header nav, .toc { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Jackson Kretzer</h1>
+    <div class="tag">Mechanical Engineering, Virginia Tech (B.S. expected May 2029)</div>
+    <nav>
+      <a href="Jackson-Kretzer-Resume.pdf">Resume</a>
+      <a href="https://www.linkedin.com/in/LINKEDIN-HANDLE">LinkedIn</a>
+      <a href="mailto:CONTACT-EMAIL">Email</a>
+    </nav>
+    <p class="summary">I like problems where the answer has to work physically, not just on paper. I've built an underwater ROV and written its controls, fitted pipe on an active submarine production line, and I'm now designing parts that get glassed permanently into a human powered submarine. This page shows that work: the problem, what I owned, and how it turned out.</p>
+    <ul class="skills">
+      <li>SolidWorks</li><li>Fusion 360 (150+ hrs)</li><li>FEA</li><li>3D printing</li><li>GD&amp;T</li><li>Fiberglass layup</li><li>Python</li><li>PID control</li><li>MATLAB</li><li>Shop / fabrication</li>
+    </ul>
+    <div class="toc">
+      <a href="#hps"><b>01</b>Human Powered Submarine pilot rig</a>
+      <a href="#rov"><b>02</b>NAVSEA UTAP autonomous ROV</a>
+      <a href="#baja"><b>03</b>VT Baja SAE brakes and chassis</a>
+      <a href="#eb"><b>04</b>Electric Boat pipefitting</a>
+      <a href="#ftc"><b>05</b>FTC robotics captain</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="project" id="hps">
+  <h2>Human Powered Submarine: pilot rig <span class="status">In progress</span></h2>
+  <div class="meta">Virginia Tech HPS team, structures subteam · Aug 2026 to present</div>
+  <div class="facts">
+    <div><b>Role</b>Sole designer, shoulder mounts</div>
+    <div><b>Also</b>O2 tank mount, chest plate</div>
+    <div><b>Tools</b>SolidWorks, fiberglass</div>
+    <div><b>Constraint</b>Permanent once glassed in</div>
+  </div>
+  <h3>Problem</h3>
+  <p>The pilot pedals the sub underwater and needs something rigid to push against. Every mount in the pilot rig is fiberglassed permanently into the hull, so there is no adjusting a part after it goes in.</p>
+  <h3>What I did</h3>
+  <ul>
+    <li>Designed the shoulder mounts the pilot braces against while driving, sized to the pilot and the hull curvature. <!-- TODO: dimensions, material, load case --></li>
+    <li>Designed the oxygen tank mount and a chest plate for the same rig.</li>
+    <li>Settled fit, load path, and access for the layup before glassing, since nothing can be moved afterward.</li>
+  </ul>
+  <h3>Result</h3>
+  <p><!-- TODO: status as of Jan 2027 (printed fit-check? glassed in? tested in pool?) -->Design in progress for the 2027 build.</p>
+  <div class="gallery">
+    <figure data-need="CAD render of shoulder mounts in the hull"><img src="img/hps-1.jpg" alt="Shoulder mount CAD"><figcaption>Shoulder mount CAD in hull context.</figcaption></figure>
+    <figure data-need="O2 tank mount / chest plate CAD or drawing"><img src="img/hps-2.jpg" alt="Tank mount CAD"><figcaption>Oxygen tank mount and chest plate.</figcaption></figure>
+    <figure data-need="Photo of the sub, a fit check, or layup"><img src="img/hps-3.jpg" alt="Sub build photo"><figcaption>Build or fit check.</figcaption></figure>
+  </div>
+</section>
+
+<section class="project" id="rov">
+  <h2>Semi-autonomous underwater ROV</h2>
+  <div class="meta">NAVSEA Undersea Technology Apprenticeship Program, NUWC Newport · Jul to Aug 2024</div>
+  <div class="facts">
+    <div><b>Role</b>Team lead (5) and sole controls programmer</div>
+    <div><b>Tools</b>Python, Raspberry Pi, IMU</div>
+    <div><b>Key work</b>PID auto-leveling</div>
+    <div><b>Result</b>2nd of 10 teams</div>
+  </div>
+  <h3>Problem</h3>
+  <p>When the ROV picked up a payload, the weight shift pitched it forward and made it hard to drive.</p>
+  <h3>What I did</h3>
+  <ul>
+    <li>Led a five-person team and wrote the vehicle's entire control codebase in Python on a Raspberry Pi.</li>
+    <li>Read the onboard IMU to measure how pitch changed when the load came on, then built an auto-leveling system around a PID loop that corrected pitch in real time.</li>
+    <li>Wrote a compass heading routine that kept the ROV drivable with the cameras off.</li>
+  </ul>
+  <h3>Result</h3>
+  <p>Placed 2nd of 10 teams at the final demonstration. The lesson I took: diagnose from measured data first, and a software fix can solve a problem that looks mechanical.</p>
+  <div class="gallery">
+    <figure data-need="ROV photo (out of water or in the tank)"><img src="img/rov-1.jpg" alt="ROV"><figcaption>The ROV.</figcaption></figure>
+    <figure data-need="Team / demo photo, or a control-loop diagram"><img src="img/rov-2.jpg" alt="ROV demo"><figcaption>Final demonstration.</figcaption></figure>
+  </div>
+</section>
+
+<section class="project" id="baja">
+  <h2>VT Baja SAE: brakes and chassis <span class="status">In progress</span></h2>
+  <div class="meta">Virginia Tech Baja SAE · Aug 2026 to present</div>
+  <div class="facts">
+    <div><b>Brakes</b>Serviceability upgrades</div>
+    <div><b>Chassis</b>Front and rear tow points (solo)</div>
+    <div><b>Driver</b>Rules change, sled pull</div>
+    <div><b>Tools</b>SolidWorks, test plans</div>
+  </div>
+  <h3>Brakes: serviceability</h3>
+  <p>Sourcing front speed bleeders, brake line quick connectors, and line end caps to cut repair time during endurance. I check each part for fitting size and max line pressure and write the test plan that proves it won't leak or cause a brake failure.</p>
+  <h3>Chassis: tow point redesign</h3>
+  <p>A rules change forced a redesign of the front and rear tow points. I own both ends: matching them and lowering the rear for the sled pull. <!-- TODO: update with design/analysis once done --></p>
+  <div class="gallery">
+    <figure data-need="Tow point CAD (front/rear)"><img src="img/baja-1.jpg" alt="Tow point CAD"><figcaption>Tow point design.</figcaption></figure>
+    <figure data-need="Brake components or test setup photo"><img src="img/baja-2.jpg" alt="Brake parts"><figcaption>Brake serviceability parts.</figcaption></figure>
+    <figure data-need="Car photo"><img src="img/baja-3.jpg" alt="VT Baja car"><figcaption>VT Baja car.</figcaption></figure>
+  </div>
+</section>
+
+<section class="project" id="eb">
+  <h2>Pipefitting apprentice, submarine production</h2>
+  <div class="meta">General Dynamics Electric Boat · Jun to Aug 2025</div>
+  <div class="facts">
+    <div><b>Hours</b>40/week, live production schedule</div>
+    <div><b>Work</b>Pipe runs to hull components</div>
+    <div><b>Standards</b>Navy cleanliness and documentation</div>
+    <div><b>Certs</b>OSHA 40, confined space / tank entry</div>
+  </div>
+  <p>Fitted pipe runs to hull components across several sections, staged material against production plans, and prepped assemblies for welding. Seeing how much engineering it takes to get a design built correctly on the floor is the reason I want to work on the engineering side of production.</p>
+  <p class="meta">Photos of production hardware aren't shareable, so this section is text only.</p>
+</section>
+
+<section class="project" id="ftc">
+  <h2>FIRST Tech Challenge team captain</h2>
+  <div class="meta">High school robotics · Sep 2022 to Apr 2026</div>
+  <div class="facts">
+    <div><b>Funding</b>Raised $8,000 in 2 months</div>
+    <div><b>Team</b>Grew from 3 to 35</div>
+    <div><b>Result</b>5th of 36, 2026 RI States</div>
+    <div><b>Honor</b>Dean's List Finalist, 2025 Worlds</div>
+  </div>
+  <p>The team lost its coach and its funding, so I took over as captain and rebuilt it. I ran design, build, and debugging for two seasons and we tripled our scoring. When our claw pickup failed mid-season, the team redesigned it and had a new part the next day.</p>
+  <div class="gallery">
+    <figure data-need="Robot photo or CAD"><img src="img/ftc-1.jpg" alt="FTC robot"><figcaption>Competition robot.</figcaption></figure>
+    <figure data-need="Claw redesign, or team at competition"><img src="img/ftc-2.jpg" alt="FTC team"><figcaption>Claw redesign / competition.</figcaption></figure>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">Jackson Kretzer · Virginia Tech Mechanical Engineering · Updated January 2027</footer>
+<script>
+  document.querySelectorAll('figure img').forEach(function (img) {
+    function miss() { img.closest('figure').classList.add('missing'); }
+    if (img.complete && img.naturalWidth === 0) miss();
+    img.addEventListener('error', miss);
+  });
+</script>
+</body>
+</html>
